@@ -4,6 +4,8 @@ A live session-stats side pane for the Code tab of the Claude desktop app; it op
 `/session-panel`. It is a Claude Code plugin built on the mods API: a hooks module that draws a pane. This repository
 is a plugin marketplace, `philarete-mods`, that holds this one plugin.
 
+[![Listed on ClaudeMod](https://img.shields.io/badge/Listed%20on-ClaudeMod-10b981?style=flat-square)](https://www.claudemod.com/mods/session-panel)
+
 <p align="center">
   <img src="docs/images/session-panel.png" alt="The session-panel pane in the Claude desktop app" width="600">
 </p>
